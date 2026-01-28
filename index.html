@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica+SC&family=IM+Fell+English:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ramabhadra&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <title>PORTFOLIO</title>
+
+</head>
+<body>
+
+  <!-- Me -->
+  <div class="profile" onclick="openModal('profileModal')">
+    <img src="me.png" alt="Profile" />
+  </div>
+
+  <!-- Portfolio -->
+  <div class="arcade1" onclick="openModal('interestsModal')">
+    <div class="folder portfolio">
+      <img src="pf.png" alt="Works" />
+    </div>
+  </div>
+
+  <!-- Social -->
+  <div class="arcade2" onclick="openModal('skillsModal')">
+    <div class="folder social">
+      <img src="soc.png" alt="Social" />
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="folders left1" onclick="openModal('portfolioModal')">
+    <div class="folder contact">
+      <img src="contact.png" alt="Contact" />
+    </div>
+  </div>
+
+  <!-- Interests -->
+  <div class="folders left2" onclick="openModal('contactsModal')">
+    <div class="folder interests">
+      <img src="hobbies.png" alt="Interests" />
+    </div>
+  </div>
+
+  <!-- PROFILE POPUP -->
+  <div id="profileModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="path">C:\AMOR\portfolio\about_me</span>
+        <button class="close-btn" onclick="closeModal('profileModal')">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <img src="1x1.jpg" class="profile-pic" alt="Amor" />
+
+        <div class="profile-text">
+          <p class="hi">Hi! I'm</p>
+          <h1>Samantha Nicole O. Amor</h1>
+          <p class="role">I'M LEARNING, CREATING, AND GROWING IN IT</p>
+          <p class="quote">"Developing skills with purpose and intention"</p>
+          <p class="quote">QUEZON CITY UNIVERSITY | SBIT - 2B</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERESTS POPUP -->
+  <div id="interestsModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="path">C:\AMOR\portfolio\interests</span>
+        <button class="close-btn" onclick="closeModal('interestsModal')">✕</button>
+      </div>
+
+      <div class="modal-body centered">
+        <div class="profile-text centered">
+          <h1>What I'm passionate about</h1>
+          
+          <div class="interest-icons">
+            <div class="icon-item">
+              <img src="eat.png" alt="Eating" />
+              <span class="icon-label">Eating A LOT</span>
+            </div>
+            <div class="icon-item">
+              <img src="game.png" alt="Gaming" />
+              <span class="icon-label">Playing games</span>
+            </div>
+            <div class="icon-item">
+              <img src="music.png" alt="Music" />
+              <span class="icon-label">Listening to music</span>
+            </div>
+            <div class="icon-item">
+              <img src="read.png" alt="Reading" />
+              <span class="icon-label">Reading books</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKILLS POPUP -->
+  <div id="skillsModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="path">C:\AMOR\portfolio\skills</span>
+        <button class="close-btn" onclick="closeModal('skillsModal')">✕</button>
+      </div>
+
+      <div class="modal-body centered">
+        <div class="profile-text centered">
+          <h1>My areas of expertise</h1>
+          <p class="role">TECHNICAL SKILLS</p>
+          
+          <div class="skills-container">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">HTML</span>
+                <span class="skill-percentage">70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70%" style="width: 0;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">CSS</span>
+                <span class="skill-percentage">60%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="60%" style="width: 0;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percentage">50%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="50%" style="width: 0;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">PHP (MySQL)</span>
+                <span class="skill-percentage">50%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="50%" style="width: 0;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO POPUP -->
+  <div id="portfolioModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="path">C:\AMOR\portfolio\works</span>
+        <button class="close-btn" onclick="closeModal('portfolioModal')">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="profile-text">
+          <h1>My Works</h1>
+          <p class="role">PORTFOLIO</p>
+          <p style="margin-top: 12px;">In progress—stay tuned</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTS POPUP -->
+  <div id="contactsModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <span class="path">C:\AMOR\portfolio\contacts</span>
+        <button class="close-btn" onclick="closeModal('contactsModal')">✕</button>
+      </div>
+
+      <div class="modal-body centered">
+        <div class="profile-text centered">
+          <h1>Let's get in touch!</h1>
+          <p class="role">MESSAGE ME ON:</p>
+          
+          <div class="social-links">
+            <a href="https://www.facebook.com/amorsamantha143/" target="_blank">
+              <img src="fb.png" alt="Facebook" />
+            </a>
+            <a href="https://www.linkedin.com/in/samantha-amor/" target="_blank">
+              <img src="linkedin.png" alt="LinkedIn" />
+            </a>
+            <a href="mailto:amor.samanthanicole.orr">
+              <img src="gmail.png" alt="Gmail" />
+            </a>
+            <a href="https://github.com/Kuni143" target="_blank">
+              <img src="gh.png" alt="GitHub" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
